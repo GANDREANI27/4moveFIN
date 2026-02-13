@@ -1,0 +1,2124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="4Move - Ice Driving Experience, Automotive Testing, Racing Training. Centre de pilotage en Laponie suédoise."/>
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="4Move | Ice Driving Experience, Automotive Testing, Racing Training" />
+    <meta property="og:description" content="Un centre de pilotage exceptionnel en Laponie suédoise. 30 voitures de sport et une liberté unique au monde." />
+    <meta property="og:url" content="https://4move.fr" />
+    <meta property="og:image" content="https://4move.fr/og-image.jpg" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4Move | Ice Driving Experience, Automotive Testing, Racing Training" />
+    <meta name="twitter:description" content="Ice Driving en Laponie, événementiel & formation, essais & ingénierie automobile." />
+    
+    <title>4Move | Ice Driving Experience, Automotive Testing, Racing Training</title>
+
+    <!-- FONTS MONUMENTALES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- SECTION HERO -->
+    <section class="hero" id="home">
+        <nav class="navbar" role="navigation" aria-label="Navigation principale">
+            <div class="logo" aria-label="4Move - Retour à l'accueil">4MOVE</div>
+            <button 
+                class="menu-icon" 
+                id="openMenu" 
+                aria-label="Ouvrir le menu de navigation"
+                aria-expanded="false"
+                aria-controls="sideMenu"
+            >
+                ☰
+            </button>
+        </nav>
+
+        <div class="hero-content">
+            <!-- On met le texte complet dans data-text pour l'animation typewriter -->
+            <h1 class="hero-tagline" id="heroTitle"
+               data-text="Un centre de pilotage exceptionnel en Laponie suedoise.">
+                Un centre de pilotage exceptionnel en Laponie suédoise.
+            </h1>
+            <p class="hero-sub" id="heroSub">
+                <span class="text-highlight">30 voitures de sport</span> et une liberté unique au monde.
+                Des nouveautés 2026 qui vont vous surprendre…
+            </p>
+            <div class="hero-ctas" id="heroCtas">
+                <a href="#contact" class="hero-btn">Nous contacter</a>
+            </div>
+        </div>
+
+        <!-- Flèche animée de conversion -->
+        <div class="hero-arrow" id="heroArrow" aria-hidden="true">
+            <svg viewBox="0 -20 600 300" xmlns="http://www.w3.org/2000/svg" class="arrow-svg">
+                <!-- Ligne diagonale courbe avec 2-3 variations clairement visibles (croissance/décroissance) -->
+                <path 
+                    id="arrow-line" 
+                    d="M 30 270 C 80 240, 120 220, 150 240 C 180 260, 200 240, 230 220 C 260 200, 280 180, 310 200 C 340 220, 360 200, 390 180 C 420 160, 440 140, 470 120 C 500 100, 520 80, 550 60 C 580 40, 600 20, 630 0" 
+                    stroke="rgba(255, 255, 255, 0.9)" 
+                    stroke-width="5" 
+                    fill="none" 
+                    stroke-linecap="round"
+                />
+                <!-- Pointe de la flèche (sera orientée dynamiquement) -->
+                <g id="arrow-head-group">
+                    <path 
+                        id="arrow-head" 
+                        d="M 0 0 L -15 10 L -5 5 L -10 15 Z" 
+                        stroke="rgba(255, 255, 255, 0.9)" 
+                        stroke-width="5" 
+                        fill="rgba(255, 255, 255, 0.9)"
+                        stroke-linejoin="round"
+                    />
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <!-- MARQUEE CONTINU #1 (sous le hero) -->
+    <div class="marquee marquee--reverse" id="firstMarquee" aria-hidden="true">
+        <div class="marquee-track">
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+        </div>
+    </div>
+
+    <main>
+    <!-- SECTION OFFRES / PACKAGES -->
+    <section class="section projects-section" id="offres" aria-labelledby="offres-title">
+        <div class="section-inner">
+            <h2 class="section-title" id="offres-title">Nos voitures</h2>
+
+        </div>
+
+        <div class="projects-scroller">
+            <div class="projects-track">
+                <!-- 19 véhicules Ice Driving - Flotte 4Move -->
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GR86.jpg" alt="Toyota GR86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GR86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GT86-2024.jpg" alt="Toyota GT86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GT86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo6.jpg" alt="Mitsubishi Lancer Evolution VI – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution VI</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo9.jpg" alt="Mitsubishi Lancer Evolution IX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution IX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-fordescort.jpg" alt="Ford Escort RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Escort RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-gt3.jpg" alt="Porsche 911 GT3 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4.jpg" alt="Porsche Cayman GT4 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4RS-1.jpg" alt="Porsche Cayman GT4 RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4 RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web18.jpg" alt="Subaru Impreza WRX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza WRX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web38.jpg" alt="Alpine A110 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Alpine A110</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web40.jpg" alt="Porsche 911 Cup – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Cup</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web41.jpg" alt="Proto Funyo – Ice Driving">
+                    </div>
+                    <div class="project-footer">Proto Funyo</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web42.jpg" alt="Porsche 911 GT3 R – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3 R</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web051.jpg" alt="Ford Mustang V8 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Mustang V8</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web053.jpg" alt="Toyota Yaris GR – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota Yaris GR</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web054.jpg" alt="Subaru Impreza GrN – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza GrN</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web057.jpg" alt="Porsche 911 Ice – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Ice</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web058.jpg" alt="Nissan 370Z – Ice Driving">
+                    </div>
+                    <div class="project-footer">Nissan 370Z</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web059.jpg" alt="BMW M3 E36 – Ice Driving">
+                    </div>
+                    <div class="project-footer">BMW M3 E36</div>
+                </div>
+                <!-- Duplication pour défilement infini -->
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GR86.jpg" alt="Toyota GR86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GR86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GT86-2024.jpg" alt="Toyota GT86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GT86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo6.jpg" alt="Mitsubishi Lancer Evolution VI – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution VI</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo9.jpg" alt="Mitsubishi Lancer Evolution IX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution IX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-fordescort.jpg" alt="Ford Escort RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Escort RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-gt3.jpg" alt="Porsche 911 GT3 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4.jpg" alt="Porsche Cayman GT4 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4RS-1.jpg" alt="Porsche Cayman GT4 RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4 RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web18.jpg" alt="Subaru Impreza WRX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza WRX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web38.jpg" alt="Alpine A110 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Alpine A110</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web40.jpg" alt="Porsche 911 Cup – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Cup</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web41.jpg" alt="Proto Funyo – Ice Driving">
+                    </div>
+                    <div class="project-footer">Proto Funyo</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web42.jpg" alt="Porsche 911 GT3 R – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3 R</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web051.jpg" alt="Ford Mustang V8 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Mustang V8</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web053.jpg" alt="Toyota Yaris GR – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota Yaris GR</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web054.jpg" alt="Subaru Impreza GrN – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza GrN</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web057.jpg" alt="Porsche 911 Ice – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Ice</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web058.jpg" alt="Nissan 370Z – Ice Driving">
+                    </div>
+                    <div class="project-footer">Nissan 370Z</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web059.jpg" alt="BMW M3 E36 – Ice Driving">
+                    </div>
+                    <div class="project-footer">BMW M3 E36</div>
+                </div>
+                <!-- Duplication pour défilement infini -->
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GR86.jpg" alt="Toyota GR86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GR86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GT86-2024.jpg" alt="Toyota GT86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GT86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo6.jpg" alt="Mitsubishi Lancer Evolution VI – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution VI</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo9.jpg" alt="Mitsubishi Lancer Evolution IX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution IX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-fordescort.jpg" alt="Ford Escort RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Escort RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-gt3.jpg" alt="Porsche 911 GT3 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4.jpg" alt="Porsche Cayman GT4 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4RS-1.jpg" alt="Porsche Cayman GT4 RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4 RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web18.jpg" alt="Subaru Impreza WRX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza WRX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web38.jpg" alt="Alpine A110 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Alpine A110</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web40.jpg" alt="Porsche 911 Cup – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Cup</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web41.jpg" alt="Proto Funyo – Ice Driving">
+                    </div>
+                    <div class="project-footer">Proto Funyo</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web42.jpg" alt="Porsche 911 GT3 R – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3 R</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web051.jpg" alt="Ford Mustang V8 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Mustang V8</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web053.jpg" alt="Toyota Yaris GR – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota Yaris GR</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web054.jpg" alt="Subaru Impreza GrN – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza GrN</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web057.jpg" alt="Porsche 911 Ice – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Ice</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web058.jpg" alt="Nissan 370Z – Ice Driving">
+                    </div>
+                    <div class="project-footer">Nissan 370Z</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web059.jpg" alt="BMW M3 E36 – Ice Driving">
+                    </div>
+                    <div class="project-footer">BMW M3 E36</div>
+                </div>
+                <!-- Duplication pour défilement infini -->
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GR86.jpg" alt="Toyota GR86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GR86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GT86-2024.jpg" alt="Toyota GT86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GT86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo6.jpg" alt="Mitsubishi Lancer Evolution VI – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution VI</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo9.jpg" alt="Mitsubishi Lancer Evolution IX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution IX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-fordescort.jpg" alt="Ford Escort RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Escort RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-gt3.jpg" alt="Porsche 911 GT3 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4.jpg" alt="Porsche Cayman GT4 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4RS-1.jpg" alt="Porsche Cayman GT4 RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4 RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web18.jpg" alt="Subaru Impreza WRX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza WRX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web38.jpg" alt="Alpine A110 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Alpine A110</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web40.jpg" alt="Porsche 911 Cup – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Cup</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web41.jpg" alt="Proto Funyo – Ice Driving">
+                    </div>
+                    <div class="project-footer">Proto Funyo</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web42.jpg" alt="Porsche 911 GT3 R – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3 R</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web051.jpg" alt="Ford Mustang V8 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Mustang V8</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web053.jpg" alt="Toyota Yaris GR – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota Yaris GR</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web054.jpg" alt="Subaru Impreza GrN – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza GrN</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web057.jpg" alt="Porsche 911 Ice – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Ice</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web058.jpg" alt="Nissan 370Z – Ice Driving">
+                    </div>
+                    <div class="project-footer">Nissan 370Z</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web059.jpg" alt="BMW M3 E36 – Ice Driving">
+                    </div>
+                    <div class="project-footer">BMW M3 E36</div>
+                </div>
+                <!-- Duplication pour défilement infini -->
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GR86.jpg" alt="Toyota GR86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GR86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GT86-2024.jpg" alt="Toyota GT86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GT86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo6.jpg" alt="Mitsubishi Lancer Evolution VI – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution VI</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo9.jpg" alt="Mitsubishi Lancer Evolution IX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution IX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-fordescort.jpg" alt="Ford Escort RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Escort RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-gt3.jpg" alt="Porsche 911 GT3 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4.jpg" alt="Porsche Cayman GT4 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4RS-1.jpg" alt="Porsche Cayman GT4 RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4 RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web18.jpg" alt="Subaru Impreza WRX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza WRX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web38.jpg" alt="Alpine A110 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Alpine A110</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web40.jpg" alt="Porsche 911 Cup – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Cup</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web41.jpg" alt="Proto Funyo – Ice Driving">
+                    </div>
+                    <div class="project-footer">Proto Funyo</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web42.jpg" alt="Porsche 911 GT3 R – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3 R</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web051.jpg" alt="Ford Mustang V8 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Mustang V8</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web053.jpg" alt="Toyota Yaris GR – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota Yaris GR</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web054.jpg" alt="Subaru Impreza GrN – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza GrN</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web057.jpg" alt="Porsche 911 Ice – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Ice</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web058.jpg" alt="Nissan 370Z – Ice Driving">
+                    </div>
+                    <div class="project-footer">Nissan 370Z</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web059.jpg" alt="BMW M3 E36 – Ice Driving">
+                    </div>
+                    <div class="project-footer">BMW M3 E36</div>
+                </div>
+                <!-- Duplication pour défilement infini -->
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GR86.jpg" alt="Toyota GR86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GR86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GT86-2024.jpg" alt="Toyota GT86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GT86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo6.jpg" alt="Mitsubishi Lancer Evolution VI – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution VI</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo9.jpg" alt="Mitsubishi Lancer Evolution IX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution IX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-fordescort.jpg" alt="Ford Escort RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Escort RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-gt3.jpg" alt="Porsche 911 GT3 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4.jpg" alt="Porsche Cayman GT4 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4RS-1.jpg" alt="Porsche Cayman GT4 RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4 RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web18.jpg" alt="Subaru Impreza WRX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza WRX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web38.jpg" alt="Alpine A110 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Alpine A110</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web40.jpg" alt="Porsche 911 Cup – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Cup</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web41.jpg" alt="Proto Funyo – Ice Driving">
+                    </div>
+                    <div class="project-footer">Proto Funyo</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web42.jpg" alt="Porsche 911 GT3 R – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3 R</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web051.jpg" alt="Ford Mustang V8 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Mustang V8</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web053.jpg" alt="Toyota Yaris GR – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota Yaris GR</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web054.jpg" alt="Subaru Impreza GrN – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza GrN</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web057.jpg" alt="Porsche 911 Ice – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Ice</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web058.jpg" alt="Nissan 370Z – Ice Driving">
+                    </div>
+                    <div class="project-footer">Nissan 370Z</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web059.jpg" alt="BMW M3 E36 – Ice Driving">
+                    </div>
+                    <div class="project-footer">BMW M3 E36</div>
+                </div>
+                <!-- Duplication pour défilement infini -->
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GR86.jpg" alt="Toyota GR86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GR86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GT86-2024.jpg" alt="Toyota GT86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GT86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo6.jpg" alt="Mitsubishi Lancer Evolution VI – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution VI</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo9.jpg" alt="Mitsubishi Lancer Evolution IX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution IX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-fordescort.jpg" alt="Ford Escort RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Escort RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-gt3.jpg" alt="Porsche 911 GT3 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4.jpg" alt="Porsche Cayman GT4 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4RS-1.jpg" alt="Porsche Cayman GT4 RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4 RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web18.jpg" alt="Subaru Impreza WRX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza WRX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web38.jpg" alt="Alpine A110 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Alpine A110</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web40.jpg" alt="Porsche 911 Cup – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Cup</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web41.jpg" alt="Proto Funyo – Ice Driving">
+                    </div>
+                    <div class="project-footer">Proto Funyo</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web42.jpg" alt="Porsche 911 GT3 R – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3 R</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web051.jpg" alt="Ford Mustang V8 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Mustang V8</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web053.jpg" alt="Toyota Yaris GR – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota Yaris GR</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web054.jpg" alt="Subaru Impreza GrN – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza GrN</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web057.jpg" alt="Porsche 911 Ice – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Ice</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web058.jpg" alt="Nissan 370Z – Ice Driving">
+                    </div>
+                    <div class="project-footer">Nissan 370Z</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web059.jpg" alt="BMW M3 E36 – Ice Driving">
+                    </div>
+                    <div class="project-footer">BMW M3 E36</div>
+                </div>
+                <!-- Duplication pour défilement infini -->
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GR86.jpg" alt="Toyota GR86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GR86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/GT86-2024.jpg" alt="Toyota GT86 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota GT86</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo6.jpg" alt="Mitsubishi Lancer Evolution VI – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution VI</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-evo9.jpg" alt="Mitsubishi Lancer Evolution IX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Mitsubishi Lancer Evolution IX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-fordescort.jpg" alt="Ford Escort RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Escort RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-gt3.jpg" alt="Porsche 911 GT3 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4.jpg" alt="Porsche Cayman GT4 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/vignette-GT4RS-1.jpg" alt="Porsche Cayman GT4 RS – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche Cayman GT4 RS</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web18.jpg" alt="Subaru Impreza WRX – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza WRX</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web38.jpg" alt="Alpine A110 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Alpine A110</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web40.jpg" alt="Porsche 911 Cup – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Cup</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web41.jpg" alt="Proto Funyo – Ice Driving">
+                    </div>
+                    <div class="project-footer">Proto Funyo</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web42.jpg" alt="Porsche 911 GT3 R – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 GT3 R</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web051.jpg" alt="Ford Mustang V8 – Ice Driving">
+                    </div>
+                    <div class="project-footer">Ford Mustang V8</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web053.jpg" alt="Toyota Yaris GR – Ice Driving">
+                    </div>
+                    <div class="project-footer">Toyota Yaris GR</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web054.jpg" alt="Subaru Impreza GrN – Ice Driving">
+                    </div>
+                    <div class="project-footer">Subaru Impreza GrN</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web057.jpg" alt="Porsche 911 Ice – Ice Driving">
+                    </div>
+                    <div class="project-footer">Porsche 911 Ice</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web058.jpg" alt="Nissan 370Z – Ice Driving">
+                    </div>
+                    <div class="project-footer">Nissan 370Z</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-body">
+                        <img src="assets/gallery/web059.jpg" alt="BMW M3 E36 – Ice Driving">
+                    </div>
+                    <div class="project-footer">BMW M3 E36</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE CONTINU #2 (inverse, entre PROJETS et CONTACT) -->
+    <div class="marquee marquee--reverse" aria-hidden="true">
+        <div class="marquee-track">
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+        </div>
+    </div>
+
+    <!-- SECTION NOS ACTIVITÉS -->
+    <section class="section section-alt" id="approach" aria-labelledby="approach-title">
+        <div class="section-inner">
+            <h2 class="section-title" id="approach-title">Nos activités</h2>
+        </div>
+        
+        <div class="approach-timeline">
+            <div class="timeline-line">
+                <div class="timeline-progress" id="timelineProgress"></div>
+            </div>
+            
+            <div class="approach-content">
+                <div class="approach-step" data-step="1">
+                    <div class="approach-step-number">01</div>
+                    <div class="approach-step-content">
+                        <h3 class="approach-step-title">Ice Driving Laponie</h3>
+                        <p class="approach-step-text">Partageons notre passion du beau geste de conduite, en toute liberté ! Un site magique, un staff expérimenté, une convivialité unique, et 30 voitures de sport et de rallye. Réservations 2026 ouvertes.</p>
+                    </div>
+                </div>
+
+                <div class="approach-step" data-step="2">
+                    <div class="approach-step-number">02</div>
+                    <div class="approach-step-content">
+                        <h3 class="approach-step-title">Événementiel & Team building</h3>
+                        <p class="approach-step-text">La passion et l'expérience de toute l'équipe pédagogique et événementielle nous permettent d'apporter une forte valeur ajoutée à tout type d'évènement automobile. Organisez vos évènements avec 4Move et vivez une expérience unique !</p>
+                    </div>
+                </div>
+
+                <div class="approach-step" data-step="3">
+                    <div class="approach-step-number">03</div>
+                    <div class="approach-step-content">
+                        <h3 class="approach-step-title">Assistance Compétition</h3>
+                        <p class="approach-step-text">Assistance technique pour l'analyse des acquisitions de données en compétition automobile : coaching pilote, aide à la mise au point et au développement des performances.</p>
+                    </div>
+                </div>
+
+                <div class="approach-step" data-step="4">
+                    <div class="approach-step-number">04</div>
+                    <div class="approach-step-content">
+                        <h3 class="approach-step-title">Lamborghini Experience</h3>
+                        <p class="approach-step-text">Le domptage des versions de compétition de la marque au taureau, sur les plus prestigieux circuits italiens. Location véhicules, accès circuit, staff technique, assurance, instructeurs, pack voyage et visite des usines mythiques inclus.</p>
+                    </div>
+                </div>
+
+                <div class="approach-step" data-step="5">
+                    <div class="approach-step-number">05</div>
+                    <div class="approach-step-content">
+                        <h3 class="approach-step-title">Essais & Ingénierie Automobile</h3>
+                        <p class="approach-step-text">Notre équipe d'ingénieurs et d'essayeurs expérimentés issus de l'industrie automobile est à même de vous aider dans vos projets : liaisons au sol, systèmes d'aide à la conduite, synthèse dynamique route.</p>
+                </div>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE CONTINU #3 (entre NOTRE APPROCHE et EXPERTISES) -->
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+        </div>
+    </div>
+
+    <!-- SECTION NOS EXPÉRIENCES -->
+    <section class="section" id="expertises" aria-labelledby="expertises-title">
+        <div class="section-inner">
+            <h2 class="section-title" id="expertises-title">Ce qu'on propose</h2>
+        </div>
+        
+        <div class="expertises-carousels">
+            <!-- Premier carousel : gauche à droite -->
+            <div class="expertises-carousel expertises-carousel--forward">
+                <div class="expertises-track">
+                    <!-- LOT 1 -->
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">#apprentissage</h3>
+                            <p class="expertise-description">Stages de pilotage sur glace, coaching individuel avec acquisitions de données, formation au beau geste de conduite.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">#partage</h3>
+                            <p class="expertise-description">Événements & Team building, networking en toute confiance, expérience conviviale et inoubliable en Laponie.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">#performance</h3>
+                            <p class="expertise-description">Assistance compétition, essais & ingénierie automobile, mise au point chassis, analyse des acquisitions de données.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Ice Driving</h3>
+                            <p class="expertise-description">30 voitures de sport en Laponie suédoise. Bronze, Silver, Gold, 100% Porsche. Formats 2 ou 3 jours, 6h à 15h de pilotage.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Magny Cours F1</h3>
+                            <p class="expertise-description">Événements & Team building sur circuit. 16 années d'expérience au service de l'industrie automobile et des entreprises.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Coaching Monoplace</h3>
+                            <p class="expertise-description">FR2.0, pilotage de monoplaces sur les plus grands circuits français. Découvrez les vrais appuis aérodynamiques !</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Lamborghini Experience</h3>
+                            <p class="expertise-description">Versions compétition sur circuits italiens prestigieux. Imola, pack voyage, visite des usines mythiques inclus.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Ingénierie & Essais</h3>
+                            <p class="expertise-description">Liaisons au sol, ADAS, synthèse dynamique route. Savoir-faire reconnu dans l'industrie automobile.</p>
+                        </div>
+                    </div>
+                    <!-- LOT 2 - Duplication pour boucle infinie -->
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">#apprentissage</h3>
+                            <p class="expertise-description">Stages de pilotage sur glace, coaching individuel avec acquisitions de données, formation au beau geste de conduite.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">#partage</h3>
+                            <p class="expertise-description">Événements & Team building, networking en toute confiance, expérience conviviale et inoubliable en Laponie.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">#performance</h3>
+                            <p class="expertise-description">Assistance compétition, essais & ingénierie automobile, mise au point chassis, analyse des acquisitions de données.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Ice Driving</h3>
+                            <p class="expertise-description">30 voitures de sport en Laponie suédoise. Bronze, Silver, Gold, 100% Porsche. Formats 2 ou 3 jours, 6h à 15h de pilotage.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Magny Cours F1</h3>
+                            <p class="expertise-description">Événements & Team building sur circuit. 16 années d'expérience au service de l'industrie automobile et des entreprises.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Coaching Monoplace</h3>
+                            <p class="expertise-description">FR2.0, pilotage de monoplaces sur les plus grands circuits français. Découvrez les vrais appuis aérodynamiques !</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Lamborghini Experience</h3>
+                            <p class="expertise-description">Versions compétition sur circuits italiens prestigieux. Imola, pack voyage, visite des usines mythiques inclus.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Ingénierie & Essais</h3>
+                            <p class="expertise-description">Liaisons au sol, ADAS, synthèse dynamique route. Savoir-faire reconnu dans l'industrie automobile.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Deuxième carousel : droite à gauche (même contenu, sens inverse) -->
+            <div class="expertises-carousel expertises-carousel--reverse">
+                <div class="expertises-track">
+                    <!-- LOT 1 -->
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">#apprentissage</h3>
+                            <p class="expertise-description">Stages de pilotage sur glace, coaching individuel avec acquisitions de données, formation au beau geste de conduite.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">#partage</h3>
+                            <p class="expertise-description">Événements & Team building, networking en toute confiance, expérience conviviale et inoubliable en Laponie.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">#performance</h3>
+                            <p class="expertise-description">Assistance compétition, essais & ingénierie automobile, mise au point chassis, analyse des acquisitions de données.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Ice Driving</h3>
+                            <p class="expertise-description">30 voitures de sport en Laponie suédoise. Bronze, Silver, Gold, 100% Porsche. Formats 2 ou 3 jours, 6h à 15h de pilotage.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Magny Cours F1</h3>
+                            <p class="expertise-description">Événements & Team building sur circuit. 16 années d'expérience au service de l'industrie automobile et des entreprises.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Coaching Monoplace</h3>
+                            <p class="expertise-description">FR2.0, pilotage de monoplaces sur les plus grands circuits français. Découvrez les vrais appuis aérodynamiques !</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Lamborghini Experience</h3>
+                            <p class="expertise-description">Versions compétition sur circuits italiens prestigieux. Imola, pack voyage, visite des usines mythiques inclus.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Ingénierie & Essais</h3>
+                            <p class="expertise-description">Liaisons au sol, ADAS, synthèse dynamique route. Savoir-faire reconnu dans l'industrie automobile.</p>
+                        </div>
+                    </div>
+                    <!-- LOT 2 - Duplication pour boucle infinie -->
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">#apprentissage</h3>
+                            <p class="expertise-description">Stages de pilotage sur glace, coaching individuel avec acquisitions de données, formation au beau geste de conduite.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">#partage</h3>
+                            <p class="expertise-description">Événements & Team building, networking en toute confiance, expérience conviviale et inoubliable en Laponie.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">#performance</h3>
+                            <p class="expertise-description">Assistance compétition, essais & ingénierie automobile, mise au point chassis, analyse des acquisitions de données.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Ice Driving</h3>
+                            <p class="expertise-description">30 voitures de sport en Laponie suédoise. Bronze, Silver, Gold, 100% Porsche. Formats 2 ou 3 jours, 6h à 15h de pilotage.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Magny Cours F1</h3>
+                            <p class="expertise-description">Événements & Team building sur circuit. 16 années d'expérience au service de l'industrie automobile et des entreprises.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Coaching Monoplace</h3>
+                            <p class="expertise-description">FR2.0, pilotage de monoplaces sur les plus grands circuits français. Découvrez les vrais appuis aérodynamiques !</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Lamborghini Experience</h3>
+                            <p class="expertise-description">Versions compétition sur circuits italiens prestigieux. Imola, pack voyage, visite des usines mythiques inclus.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-card-content">
+                            <h3 class="expertise-title">Ingénierie & Essais</h3>
+                            <p class="expertise-description">Liaisons au sol, ADAS, synthèse dynamique route. Savoir-faire reconnu dans l'industrie automobile.</p>
+                </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE CONTINU #4 (entre EXPERTISES et CONTACT) -->
+    <div class="marquee marquee--reverse" aria-hidden="true">
+        <div class="marquee-track">
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+            <span>Ice Driving Laponie</span>
+            <span>Pilotage sur glace</span>
+            <span>Événementiel & Team building</span>
+            <span>Essais & Ingénierie automobile</span>
+            <span>Coaching & Compétition</span>
+        </div>
+    </div>
+
+    <!-- SECTION CONTACT -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+        <div class="section-inner">
+            <h2 class="section-title" id="contact-title">Contact</h2>
+
+            <form class="contact-form" id="contactForm" novalidate>
+                <div class="field">
+                    <label for="contact-name">Votre nom</label>
+                    <input 
+                        type="text" 
+                        id="contact-name" 
+                        name="name" 
+                        placeholder="Votre nom" 
+                        required
+                        aria-required="true"
+                        aria-invalid="false"
+                    >
+                    <span class="field-error" id="name-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                    <label for="contact-email">Votre email</label>
+                    <input 
+                        type="email" 
+                        id="contact-email" 
+                        name="email" 
+                        placeholder="vous@exemple.com" 
+                        required
+                        aria-required="true"
+                        aria-invalid="false"
+                    >
+                    <span class="field-error" id="email-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                    <label for="contact-project">Votre message</label>
+                    <textarea 
+                        id="contact-project" 
+                        name="project" 
+                        placeholder="Réservation, devis, informations sur nos stages Ice Driving..." 
+                        required
+                        aria-required="true"
+                        aria-invalid="false"
+                    ></textarea>
+                    <span class="field-error" id="project-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-message" id="formMessage" role="alert" aria-live="polite"></div>
+                <button type="submit" class="hero-btn">Envoyer</button>
+            </form>
+        </div>
+    </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-background"></div>
+        <div class="footer-inner">
+            <div class="footer-main">
+                <div class="footer-col footer-col--brand">
+                <div class="footer-logo">4MOVE</div>
+                    <p class="footer-tagline">Ice Driving Experience, <span class="text-glow">Automotive Testing</span>, Racing Training.</p>
+                    <p class="footer-description">Centre de pilotage exceptionnel en Laponie suédoise. Événementiel, formation, essais & ingénierie automobile.</p>
+                </div>
+                
+                <div class="footer-col footer-col--links">
+                    <h3 class="footer-col-title">Accueil</h3>
+                    <nav class="footer-nav">
+                        <a href="#home" class="footer-link">Home</a>
+                        <a href="#offres" class="footer-link">Ice Driving</a>
+                        <a href="#approach" class="footer-link">Nos activités</a>
+                        <a href="#expertises" class="footer-link">Expériences</a>
+                        <a href="#contact" class="footer-link">Contact</a>
+                    </nav>
+                </div>
+                
+                <div class="footer-col footer-col--services">
+                    <h3 class="footer-col-title">Activités</h3>
+                    <nav class="footer-nav">
+                        <a href="#offres" class="footer-service">Ice Driving Laponie</a>
+                        <a href="#approach" class="footer-service">B2B & Formation</a>
+                        <a href="#approach" class="footer-service">Essais & Ingénierie</a>
+                        <a href="#contact" class="footer-service">Réservations</a>
+                        <a href="#contact" class="footer-service">Devis en ligne</a>
+                    </nav>
+                </div>
+                
+                <div class="footer-col footer-col--contact">
+                    <h3 class="footer-col-title">Contact</h3>
+                    <div class="footer-contact-info">
+                        <a href="tel:+33223612641" class="footer-contact-link">
+                            <span>+33 (0)2 23 61 26 41</span>
+                        </a>
+            </div>
+            </div>
+        </div>
+            
+            <div class="footer-divider"></div>
+            
+        <div class="footer-bottom">
+                <div class="footer-bottom-left">
+            <span>© <span id="year"></span> 4Move Consulting. Tous droits réservés.</span>
+                </div>
+                <div class="footer-bottom-right">
+                    <a href="#" class="footer-legal-link">Accueil</a>
+                    <span class="footer-separator">•</span>
+                    <a href="#" class="footer-legal-link">CGV</a>
+                    <span class="footer-separator">•</span>
+                    <a href="#" class="footer-legal-link">Mentions légales</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- OVERLAY BACKDROP -->
+    <div class="menu-overlay" id="menuOverlay" aria-hidden="true"></div>
+
+    <!-- MENU LATERAL + CAROUSEL VERTICAL -->
+    <aside 
+        class="side-menu" 
+        id="sideMenu" 
+        role="dialog" 
+        aria-modal="true" 
+        aria-label="Menu de navigation"
+        aria-hidden="true"
+    >
+        <div class="side-menu-content">
+            <button 
+                class="close-btn" 
+                id="closeMenu" 
+                aria-label="Fermer le menu de navigation"
+            >
+                <span class="close-icon">✕</span>
+            </button>
+
+            <nav class="carousel" id="carousel" role="navigation" aria-label="Navigation du menu">
+                <a href="#home" class="carousel-item" data-target="home" aria-label="Aller à la section Accueil">
+                    <span class="menu-item-text">HOME</span>
+                </a>
+                <a href="#offres" class="carousel-item" data-target="offres" aria-label="Aller à la section Ice Driving">
+                    <span class="menu-item-text">ICE DRIVING</span>
+                </a>
+                <a href="#approach" class="carousel-item" data-target="approach" aria-label="Aller à la section Nos activités">
+                    <span class="menu-item-text">EVENTS</span>
+                </a>
+                <a href="#expertises" class="carousel-item" data-target="expertises" aria-label="Aller à la section Essais & Ingénierie">
+                    <span class="menu-item-text">ESSAIS & INGÉNIERIE</span>
+                </a>
+                <a href="#contact" class="carousel-item" data-target="contact" aria-label="Aller à la section Contact">
+                    <span class="menu-item-text">CONTACT</span>
+                </a>
+            </nav>
+        </div>
+    </aside>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- SCRIPT PRINCIPAL -->
+    <script src="main.js"></script>
+
+</body>
+</html>
